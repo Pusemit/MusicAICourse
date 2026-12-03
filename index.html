@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="音乐人工智能研讨会征稿，涵盖音乐传播、音乐创作、音乐教育、音乐体验与音乐表演。接受中英文理论论文、研究论文和实践报告。">
+<title>音乐人工智能研讨会 | Symposium on Music Artificial Intelligence</title>
+<style>
+:root{color-scheme:light;--ink:#17242a;--sub:#445a5d;--paper:#f6f8f1;--line:#cad4c6;--forest:#123832;--mint:#d4ebcb;--yellow:#f3ce62;--dark:#112f2b;--display:"Songti SC","Noto Serif CJK SC","SimSun",serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.72 system-ui,-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+a{color:inherit;text-underline-offset:.25em}a:hover{text-decoration-thickness:2px}button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #536ecc;outline-offset:5px}::selection{background:#eed584;color:var(--ink)}
+.wrap{width:min(1200px,calc(100% - 88px));margin:auto}.top{border-bottom:1px solid var(--line)}.top .wrap{min-height:72px;display:flex;justify-content:space-between;align-items:center;gap:20px}.wordmark{display:inline-flex;align-items:center;gap:13px;text-decoration:none;font-weight:750}.mark{width:27px;height:28px;display:flex;align-items:center;justify-content:center;gap:3px}.mark i{display:block;width:3px;background:#34765d;border-radius:3px}.mark i:nth-child(1){height:11px}.mark i:nth-child(2){height:24px}.mark i:nth-child(3){height:16px}.mark i:nth-child(4){height:8px}
+nav{display:flex;flex-wrap:wrap;gap:9px 24px;align-items:center}nav a{text-decoration:none;font-size:.9rem;font-weight:650}nav a:hover{text-decoration:underline}
+.hero{background:var(--forest);color:#f5faee;overflow:hidden}.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;padding-block:76px 72px}.hero h1{font:700 clamp(3rem,6.2vw,5.7rem)/1.13 var(--display);letter-spacing:-.04em;margin:0}.english{color:#c2dbcb;margin:19px 0 25px;font-size:clamp(1.03rem,2vw,1.34rem);line-height:1.3}.intro{color:#d9e9e0;max-width:32em;margin:0 0 30px}.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 19px;border:1px solid transparent;font-weight:700;text-decoration:none;border-radius:5px;line-height:1.4}.primary{background:var(--yellow);color:#1e2b25}.primary:hover{background:#ffe191}.ghost{border-color:#9cb8a7;color:#f5faee}.ghost:hover{background:#245349}
+.score{margin:0;padding:21px 22px 16px;background:var(--dark);border:1px solid #487367;border-radius:12px;min-width:0}.score canvas{display:block;width:100%;height:237px}.score figcaption{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;color:#d4ebcb;font-size:.86rem}.player{border:1px solid #97bfa8;border-radius:5px;background:transparent;color:#f2f8ed;padding:6px 10px;min-height:38px}.player:hover{background:#245349}.player:disabled{opacity:.65;cursor:default}.player-error{width:100%;color:#f8df93}
+.facts{background:#e1edd8;border-bottom:1px solid var(--line)}.facts dl{margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr)}.facts dl>div{padding:20px 24px;border-inline-end:1px solid #bdcfb7}.facts dl>div:first-child{padding-inline-start:0}.facts dl>div:last-child{border:0}.facts dt{font-size:.85rem;color:var(--sub)}.facts dd{margin:3px 0 0;font-weight:750}
+section.content{padding-block:64px;border-bottom:1px solid var(--line);scroll-margin-top:16px}.section-grid{display:grid;grid-template-columns:minmax(235px,.68fr) minmax(0,1.32fr);gap:36px 52px}.section-grid h2{font:700 clamp(2rem,4vw,3.3rem)/1.13 var(--display);letter-spacing:-.025em;margin:0}.section-grid h2+p{max-width:23em;color:var(--sub);margin:15px 0 0}.entries{margin:0}.entry{padding:16px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(135px,.6fr) minmax(0,1fr);gap:10px 22px}.entry:last-child{border-bottom:1px solid var(--line)}.entry dt{font-weight:750}.entry dd{margin:0;color:var(--sub)}.submission{background:#e8efe2}.flow{margin:0;padding-inline-start:1.45em}.flow li{padding:0 0 13px .35em}.status{background:#f6f8f1;padding:13px 17px;margin:8px 0 14px;border:1px solid var(--line);border-radius:6px}.links{display:flex;flex-wrap:wrap;gap:8px 20px}.editorial{background:#eff3e9}.report-section .wrap{max-width:920px}.report-section h2{font:700 clamp(2.1rem,4vw,3.35rem)/1.2 var(--display);margin:0 0 14px}.report-section p{max-width:45em}.report{margin-top:24px;border:1px solid var(--line);border-radius:9px;background:#fafbf6}.report summary{padding:17px 23px;font-weight:740;cursor:pointer}.report[open] summary{border-bottom:1px solid var(--line)}article{padding:clamp(18px,5vw,49px);max-width:850px;margin:auto}article h3{font:700 clamp(1.6rem,4vw,2.7rem)/1.28 var(--display);margin:0 0 16px}article h4{font-size:1.18rem;margin:32px 0 11px}article p,article li{line-height:1.95}article p{margin:0 0 1em}.doc-meta{color:var(--sub)}.report-toc{display:flex;flex-wrap:wrap;gap:6px 19px;padding-bottom:15px;border-bottom:1px solid var(--line)}.report-toc a{color:#2b5a4c}
+footer{background:var(--dark);color:#daf0df;padding:28px 0}footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}footer a{font-size:.92rem}.skip{position:absolute;left:12px;top:-100px;background:#fff;padding:9px;z-index:2}.skip:focus{top:10px}
+@media(max-width:900px){.wrap{width:calc(100% - 48px)}.hero .wrap{gap:26px}.score{padding:12px}.score canvas{height:205px}.section-grid{gap:24px 30px}}
+@media(max-width:680px){.wrap{width:calc(100% - 36px)}.top .wrap{flex-direction:column;align-items:flex-start;gap:3px;padding-block:13px}nav{gap:3px 16px}nav a{padding-block:4px}.hero .wrap,.section-grid{grid-template-columns:minmax(0,1fr)}.hero .wrap{padding-block:39px 30px;gap:23px}.hero h1{font-size:clamp(2.55rem,10vw,4rem)}.english{margin-block:13px 17px}.intro{margin-bottom:21px}.score canvas{height:170px}.facts dl{grid-template-columns:1fr}.facts dl>div{padding:10px 0;display:flex;align-items:baseline;justify-content:space-between;border-inline-end:0;border-bottom:1px solid #bdcfb7}.facts dd{margin:0}section.content{padding-block:42px}.entry{grid-template-columns:1fr;gap:1px}.section-grid h2+p{max-width:unset}}
+@media print{.top,.hero,.facts,footer,.report summary{display:none}section.content{padding:16px 0}.report{border:0}body{background:#fff}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">跳到主要内容</a>
+<header class="top"><div class="wrap">
+<a class="wordmark" href="#top"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>音乐人工智能研讨会</a>
+<nav aria-label="站点导航"><a href="#cfp">征稿主题</a><a href="#submission">投稿指南</a><a href="#dates">重要日期</a><a href="#committee">组委会</a><a href="#sample">示例报告</a></nav>
+</div></header>
+<main id="main">
+<section class="hero" aria-labelledby="event-title"><div class="wrap">
+<div>
+<!-- 根据实际会议中英文名称修改，同时更新 title、导航与页脚。 -->
+<h1 id="event-title">音乐人工智能<br>研讨会</h1>
+<p class="english" lang="en">Symposium on Music Artificial Intelligence</p>
+<p class="intro">面向音乐与人工智能领域，征集关于音乐传播、创作、教育、体验和表演的研究论文、理论论文和实践报告。</p>
+<div class="actions"><a class="btn primary" href="#submission">阅读投稿指南</a><a class="btn ghost" href="#cfp">浏览征稿主题</a></div>
+</div>
+<figure class="score">
+<canvas id="score" role="img" aria-label="四小节原创示例旋律的钢琴卷帘图。横向表示时间，纵向表示音高。"></canvas>
+<figcaption><span>四小节旋律 · 钢琴卷帘示意</span><button class="player" id="play" type="button" hidden>试听旋律</button><span class="player-error" id="player-error" role="status" hidden></span></figcaption>
+</figure>
+</div></section>
+<div class="facts"><dl class="wrap"><div><dt>会议日期</dt><dd><time datetime="2026-12-24">2026 年 12 月 24 日</time></dd></div><div><dt>会议地点</dt><dd>南京</dd></div><div><dt>投稿语言</dt><dd>中文或英文</dd></div></dl></div>
+
+<section id="cfp" class="content"><div class="wrap section-grid">
+<div><h2>征稿主题</h2><p>欢迎围绕人工智能在以下音乐领域的理论研究、技术应用与实践经验投稿。</p></div>
+<dl class="entries">
+<div class="entry"><dt>音乐传播</dt><dd>音乐推荐、内容检索、平台分发与受众研究。</dd></div>
+<div class="entry"><dt>音乐创作</dt><dd>AI 辅助作曲、作词、编曲、声音设计与人机共创。</dd></div>
+<div class="entry"><dt>音乐教育</dt><dd>智能教学、练习反馈、课程设计与学习效果评估。</dd></div>
+<div class="entry"><dt>音乐体验</dt><dd>交互聆听、沉浸式音乐体验与无障碍音乐设计。</dd></div>
+<div class="entry"><dt>音乐表演</dt><dd>智能伴奏、实时互动、表演分析与舞台应用。</dd></div>
+</dl>
+</div></section>
+
+<section id="submission" class="content submission"><div class="wrap section-grid">
+<div><h2>投稿指南</h2><p>本科生稿件正文约 2,000 字，研究生稿件正文约 5,000 字。英文稿件可按相近篇幅撰写。</p><p><a class="btn primary" href="music-ai-paper-template-zh.docx" download>下载中文 Word 投稿模板</a></p></div>
+<div>
+<ol class="flow">
+<li><strong>选择稿件形式。</strong>理论论文说明核心概念、相关讨论及论证。实践报告交代场景、设计过程、观察与局限。研究论文陈述问题、方法、实验或论证及结果。</li>
+<li><strong>撰写稿件并导出 PDF。</strong>包含标题、摘要、关键词、正文和参考文献。建议将数据和代码可用性、音频或乐谱样例、授权说明附在文末或补充材料中。</li>
+<li><strong>通过 Microsoft CMT 投稿。</strong>先注册并验证 CMT 账号。会议投稿开放后，从本站公布的会议链接进入 Author Console，选择新建投稿，填写信息并上传 PDF。</li>
+</ol>
+<!-- 开放投稿后将以下提示替换为指向实际 CMT 会议站点的链接。 -->
+<p class="status">CMT 投稿链接将在站点开通后公布。</p>
+<div class="links"><a href="https://cmt3.research.microsoft.com/docs/help/general/account-creation.html">注册 CMT 账号</a><a href="https://cmt3.research.microsoft.com/docs/help/author/author-submission-form.html">查看 CMT 投稿操作</a></div>
+</div>
+</div></section>
+
+<section id="dates" class="content"><div class="wrap section-grid">
+<div><h2>重要日期</h2><p>以下日期均以北京时间（中国标准时间，UTC+8）为准。</p></div>
+<dl class="entries">
+<div class="entry"><dt>论文投稿截止</dt><dd><time datetime="2026-12-16">2026 年 12 月 16 日</time></dd></div>
+<div class="entry"><dt>审稿截止</dt><dd><time datetime="2026-12-23">2026 年 12 月 23 日</time></dd></div>
+<div class="entry"><dt>会议日期与地点</dt><dd><time datetime="2026-12-24">2026 年 12 月 24 日</time>，南京</dd></div>
+</dl>
+</div></section>
+
+<section id="committee" class="content"><div class="wrap section-grid">
+<div><h2>组委会</h2></div>
+<div><strong>南京艺术学院现代音乐与科技系</strong></div>
+</div></section>
+
+<section id="sample" class="content report-section editorial"><div class="wrap">
+<h2>实践报告写作示例</h2>
+<p>以旋律续写工具为例，展示如何组织问题、方法、对照任务和评价指标。文中为拟议实验设计与示例工作流，供投稿作者参考。</p>
+<details class="report" id="report"><summary>阅读示例报告</summary>
+<article lang="zh-CN">
+<h3>可控旋律续写如何进入创作流程：面向人机协作的实践报告</h3>
+<p class="doc-meta">写作示例 · 设计与评估方案</p>
+<p><strong>摘要</strong> 本报告提出一个可控旋律续写工具的实践方案。工具读入短旋律，把节拍、音域、终止音以及不可改动的片段纳入生成条件，向创作者返回可试听和逐音编辑的候选。我们设计了规则续写、无约束生成和显式约束生成三种对照条件，并把候选接收、编辑量、完成时间和主观评价纳入同一观察流程。报告给出数据划分、任务设置、失败记录和材料发布的方法。正文中的工作流程与指标用于说明实践报告如何写作，尚无受试者数据或模型性能结果。</p>
+<p><strong>关键词</strong> 音乐人工智能、旋律续写、人机共同创作、符号音乐、交互评估</p>
+<nav class="report-toc" aria-label="报告目录"><a href="#r-question">问题</a><a href="#r-method">方法</a><a href="#r-workflow">创作任务</a><a href="#r-study">评估</a><a href="#r-quality">质量与失败</a><a href="#r-data">数据与权利</a><a href="#r-repro">复现</a><a href="#r-end">讨论</a></nav>
+
+<h4 id="r-question">一、问题与研究范围</h4>
+<p>写旋律有时始于两小节动机。创作者已经有节奏和音区的想法，但还未决定下一句该继续推进、回落，还是留下足够的休止。如果系统直接补成一段完整音乐，使用者可能花很多时间去拆除多余内容。这个实践把目标收窄到单声部续写。输入为一至四小节旋律，输出目标为长度确定的后续小节，用户始终能保有原有片段。作品是否更适合歌词、场景或演奏，仍由创作者在试听和修改时判断。</p>
+<p>项目关注三个问题。第一，能否把创作者明确给出的边界落实到每个候选，同时让候选保有可听辨的差别。第二，约束是否能降低从试听到定稿的操作成本，以及这种收益会不会以牺牲意外性为代价。第三，当系统给出的结果不合用时，创作者能否理解原因并修改局部。每个问题对应不同证据。约束满足率回答第一部分，任务日志与访谈帮助回答第二和第三部分。单独一项评分只能反映它所定义的现象。</p>
+<p>本文以稳定速度、固定拍号、固定音高体系内的旋律为起点。弯音、连续强弱、配器变化、多声部冲突和录音空间都超出首轮实施范围。这样的限制便于判断用户遇到的问题是生成模型造成的，还是音色和混音造成的。后续若扩展到真实演奏，应重新设计指标。例如自由速度演奏的拍点只能作为近似参考，评价应允许有明确说明的弹性处理。</p>
+
+<h4 id="r-method">二、音乐表示与候选生成</h4>
+<p>每个音符表示为起点、时值、音高和力度，起点及时值统一换算为拍数。MIDI 输入经过事件配对，解析速度和拍号，保留原始文件与转换记录。模型使用量化后的副本，编辑器保留原始输入，避免量化使用户已经写好的切分节奏发生变化。若导入文件有多条轨道，界面先要求选定一条旋律轨，再给出预览。遇到缺失的音符结束事件或超出预期的拍号时，界面可以报告问题发生的小节。</p>
+<p>最简单的基线从输入提取相邻音程和节奏单元，再按固定规则重复、顺移或在调式内改变结尾。它的好处是容易解释。使用者能看出某段续写与原动机的关系，研究者也能检查约束的附加代价。另一条路线用符号序列模型学习音符和上下文的关联。已有研究探讨了用相对注意力建模音乐中跨时间尺度的关系，本实践只借鉴用上下文预测后续事件的思路，规模和任务均另行定义。</p>
+<p>系统把用户限制拆成必须满足的条件与用于排序的偏好。音域、长度和禁止改动区域通常属于前者。更稀疏、保留动机轮廓、在句尾形成回落等属于后者。生成阶段屏蔽明显违反边界的事件，完成后再由独立验证器检查所有条件。区分生成和验证有实际价值。即使更换模型或采样算法，导出之前的检验逻辑仍然一致，也能逐项说明候选未通过的原因。</p>
+<p>为了避免一组候选只是重复小改，系统先用音程序列和节奏位置找出近似候选，再按偏好满足度选择代表。首屏拟呈现三个候选，各自标出可验证的差别，例如结束音、被改写的小节或休止的位置。轮廓差异也应在播放中能被听见。模型输出要与独立规则基线使用相同音色和音量，以免试听表现差异被误认成旋律质量差异。</p>
+<p>走到某个生成位置时，约束还可能相互冲突。例如指定终止音落在允许音域之外，即便增加采样次数也找不到有效解。某些冲突可以在请求发出前识别。其余冲突应在候选生成之后返回具体问题，并保留用户当前草稿。界面可以让用户手动调整音域或者终止音，在用户确认之前保留原条件。这样既便于复现，也能避免工具自行改动创作意图。</p>
+
+<h4 id="r-workflow">三、创作任务与界面流程</h4>
+<p>设一个示例任务。用户已有两小节上行旋律，希望后两小节逐步回落，并在第四小节第一拍到达指定音。用户导入片段，确认四四拍，将前两小节锁定，然后选择适合乐器的音域。预览时，原有音符和新增音符在同一时间轴上显示。系统先展示保持原节奏的版本，再展示增加休止和改变动机轮廓的版本。用户可以独立试听任一版本，也可以循环播放连接处。</p>
+<p>编辑采取局部启用的方式。用户可选择保留第三小节，只要求重新生成第四小节。当探索结果落在其他乐器不适合演奏的音区时，可以撤回到已有版本，再改动一个条件。最后将选定版本导出为 MIDI。导出后再次读回文件，检查持续时间、结束事件、速度和拍号，并核对被锁定区域。对于已手动修改的草稿，返回生成前须保留该修改，以免试听与提交的实际内容不一致。</p>
+<p>观察环节需要记录创作者实际做了什么。可记录片段导入、条件变更、试听、选择候选、局部替换、删除、撤销和导出等事件，并为每一事件保存相对时间。用于分析的日志应尽量采用位置和操作类别，避免保存原始草稿。创作者也应有机会跳过候选或标记任务未完成。退出和放弃是工作流程的一部分，作为独立结局统计能避免只看到顺利完成的样本。</p>
+<p>同一种过渡有时可以有多种合适写法。连接处的第一个音可以强调延续感，也可以由休止形成断句。界面在呈现候选时保留相同的起始动机，以便使用者对比续写。粗略差异可以通过钢琴卷帘查找，细节仍需试听，特别是弱起、跨小节延音和回落速度等问题。团队可在提交研究材料时附上相同条件下的候选音频，使读者能对应查看图形和听觉变化。</p>
+
+<h4 id="r-study">四、对照条件与评估方法</h4>
+<p>拟采用三种条件。规则条件使用动机变形与音域检查。无约束模型条件接收原始旋律上下文与长度指令。显式约束条件使用同一模型并启用音域、终止位置和片段锁定。三者都应共享播放、撤销、导出和编辑功能。各条件的候选数量和等待时间上限一致。这样才能把候选生成的差别与界面的易用性差别尽可能分开。若比较还要涉及候选排序，应事先说明排序规则在各方案中如何保持可比。</p>
+<p>希望每位参与者都体验三种条件，使用难度相近而内容不同的起始片段。条件顺序在参与者之间平衡，避免训练效应集中在最后一种条件。熟悉软件的练习任务与正式评估任务分开。正式任务给出可核验的创作约束，并保留适量自由部分，例如结尾应落在给定音，但下行过程由参与者决定。样本规模应根据实际资源及主要指标的精度要求确定，在开展正式收集前记录下来。</p>
+<p>客观指标包含硬约束满足率、首次获得可用候选的时间、每次任务的再生成次数和从候选到最终版本的编辑量。编辑量可以对齐音符后计算新增、删除和修改数，并对时值的小幅量化偏差设定统一容差。用时需要区分模型等待与参与者操作。错误导出、空候选和任务未完成要另行计数。将这些结果按任务或用户分组，有助于检查是否只有少数旋律类型带来了整体差异。</p>
+<p>听评建议使用统一音源和相近响度，隐藏生成条件。评价维度可以包括前后句连贯、响应给定要求、乐句完成感和主观喜欢程度。每个维度都应提供语义清楚的评分锚点。若听者可以指出具体小节，报告应同步记录该小节的音高、力度和节奏表现。两位听者可能给出相反评价，尤其在他们对张力和休止的预期不同的任务中。此时需要呈现意见分布，写明参与者背景和任务语境。</p>
+<p>分析阶段先汇总每个条件的样本数、完成情况及指标分布，再报告同一参与者的配对差异和区间估计。练习任务、失败的导出和重复试听要有事先确定的处理方法。定量表格旁应附上代表性操作路径，并说明挑选标准。访谈可围绕何时接纳、何时改写和何时放弃候选编码，保留能体现意见差异的案例。没有收集到足够数据时，应缩小结论范围并报告原因。</p>
+
+<h4 id="r-quality">五、质量边界与失败分析</h4>
+<p>团队可以先用小规模离线任务检查每种错误是否都能被发现。将测试按异常类型划分，包括长度越界、音域过宽、终止音错误、原始片段被改动，以及音符仍处于开启状态等。每一个检查都应有可重现的输入和预期行为。对于经过容错解析的文件，应在日志中标明哪些原始事件被修复，便于定位播放正常但导出不正常的情况。</p>
+<p>乐句自然度需要结合任务看。例如续写连续重复一个三音动机，可能在练习曲里合理，在需要明显句法转折的任务中却缺乏推进。另一类问题是各候选统计上不同，听起来仍十分相近。此时可以让评估者标出相似的时间段，再检查重复来自节奏网格、音域缩窄还是候选筛选。若候选差异需要借助频繁跳进才能形成，系统也可能增加用户修补旋律的成本。</p>
+<p>界面错误同样值得记录。有的参与者可能以为锁定的是整个句子，其实只选中了其中一个声部。有的参与者会把试听和采用混淆，误以为点击一个候选已经替换当前草稿。在迭代中可以把选择、试播和采用设计为有明确状态变化的动作，并保证撤销能恢复采用前的版本。发布报告时应注明界面版本。如果问题在研究中途修复，要标记哪些观察发生在旧版，并据此解释差异。</p>
+
+<h4 id="r-data">六、数据来源和创作权利</h4>
+<p>数据清单应记录作品与具体文件的来源、创建者或授权方、许可条件、允许的用途以及下载或导入的日期。对于乐谱转录、MIDI 演奏和同一作品的不同编配，作品本身与具体版本的来源应分别核对。将来源不清或用途受限的条目排除在准备公开的材料之外。若使用参与者提供的原创旋律，需事先告知是否保存用于分析、是否会公开声音示例，以及他们能如何撤回。</p>
+<p>训练、验证和测试按作品或可追溯的作品家族划分。来自同一首作品的移调版、重新量化版或转录版应进入同一集合。团队可记录规范化后的音程序列和节奏模式，寻找可能漏掉的重复，再人工检查边界案例。这样可以降低模型曾在训练阶段见过同一旋律的概率。即便测试片段与训练数据完全分离，也要在报告中写清楚曲风和地区覆盖，避免把特定语料上的结果外推到所有音乐传统。</p>
+<p>创作过程会产生个人任务日志、草稿和可能涉及身份的访谈资料。研究团队应分开保存匿名编号与身份信息，按已告知的范围和期限保存材料。试听示例可选用为报告专门写作且允许公开的旋律。若评估包含不同文化的素材，请注明调式、语境和评价者背景，并给当地音乐实践者参与制定任务与评分的机会。该做法能帮助识别哪些约束只适用于本项目的音乐语言。</p>
+
+<h4 id="r-repro">七、复现与材料提交</h4>
+<p>一份可复现的实践报告应附上软件版本、运行系统、依赖、推理参数、随机种子及数据版本。公开材料不宜仅给成品音频。可以同时提供原始片段、生成片段和最终编辑版，附带音符对齐记录。无法公开的资料可用独立创作的替代样例展示文件格式和处理过程。对于每个公开示例，应注明任务条件、输出长度、保留区域和候选筛选方法，让读者能够定位生成与人工修改的边界。</p>
+<p>提交前可做两次独立核对。第一次由实现者从干净环境运行公开材料，检查示例输入能否产出规定格式的结果。第二次由未参与实现的人只看说明，按同样任务操作并记录不明之处。说明应包含如何试听、如何回到上一个版本、如何核验导出以及哪些输入会触发失败。多次运行若出现差异，则记录种子、采样参数、模型版本和硬件环境，明确可复现的是单一候选还是候选分布。</p>
+<p>写作时可以使用一张条件表展示各组实际暴露的能力，再以两到三个曲例说明工作流。结果章应报告缺失和意外情况，并允许读者通过匿名样例或处理脚本核对关键判断。讨论章可以追问某个改动究竟改善了旋律，还是只让用户更快地表达已有意图。后一种改善也值得保留，只要报告能够用对应证据说明，避免用总体的好听程度覆盖具体差别。</p>
+
+<h4 id="r-end">八、讨论与下一步</h4>
+<p>首轮实践把成功定义为三个可观察结果。系统能遵守明确边界，创作者能在有限操作内找到和编辑候选，研究团队能说明失败是由数据、生成约束还是界面引起。若后续评估发现显式约束减少平均编辑量，但降低一些参与者对旋律意外性的评价，可以检验更灵活的偏好排序。若不同背景的人对同一候选的偏好相反，可以在保持可比任务的同时增加自由创作环节。</p>
+<p>进一步扩展可从带伴奏的旋律生成开始。和声的排列、配器位置和声部关系需要增加表示和验证规则，生成过程也会产生更多编辑权属问题。在真实制作中可关注使用者何时打开工具、剪取哪部分以及最终放在哪里。把实验室任务和长期创作过程联系起来，能帮助解释为什么一个听评得分不错的候选仍可能很少进入作品。就当前范围而言，报告给出了一套从系统边界到评价证据的完整写法，结论仍有待真实实验充实。</p>
+
+<p>实践团队还可以单独记录延迟容忍度。创作者进入试听状态后，短时间内连续提出修改属于相同尝试，等待太长会使人转去手工写作。为此可以将响应过程拆成首个可试听结果和整组候选完成两个时间点，记录用户在哪个阶段结束等待。对于因时间上限被中断的请求，应保留已有候选并标识实际产出数量。报告可以据此解释交互节奏如何改变参与者对生成能力的评价。</p>
+<p>部署到课堂或社区工作坊时，要照顾不同程度的读谱经验。可以为参与者提供同一片段的钢琴卷帘、节拍标记与可重复播放的音频，并允许每人选择熟悉的编辑入口。若招募对象只有同一课程的学生，结果只表达这一组人在给定教学任务里的表现。比起让参与者反复评价同一系统，更值得跟踪的是第二次使用时有哪些操作变得自然，哪些仍需组织者解释。这样可以分辨一次性上手问题和长期存在的交互障碍。</p>
+<p>未来也可把手工写作纳入对照，让参与者在相同时间内仅使用基础编辑器完成旋律。此时任务顺序、对软件的熟悉程度和是否携带乐器都会影响表现，需要提前记录。比较结果重点看工具是否帮助完成原有创作目标，以及新增操作的成本。</p>
+
+<h4>参考资料</h4>
+<ol>
+<li>Huang, C.-Z. A. 等. Music Transformer: Generating Music with Long-Term Structure. ICLR, 2019. <a href="https://openreview.net/pdf?id=rJe4ShAcF7">论文</a></li>
+<li>The MIDI Association. Summary of MIDI 1.0 Messages. <a href="https://midi.org/summary-of-midi-1-0-messages">技术文档</a></li>
+</ol>
+</article>
+</details>
+</div></section>
+
+<section class="content" id="cmt"><div class="wrap section-grid">
+<div><h2>投稿平台</h2></div>
+<div>
+<p id="cmt-acknowledgment" lang="en">The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.</p>
+<a href="https://cmt3.research.microsoft.com/docs/help/general/request-conference.html#cmt-acknowledgment">Microsoft CMT 官方致谢原文</a>
+</div></div></section>
+</main>
+<footer><div class="wrap"><strong>音乐人工智能研讨会</strong><a href="#top">回到顶部</a></div></footer>
+<script>
+const notes = [[0,60,1],[1,64,.75],[2,67,1.5],[3.5,64,.5],[4,62,1],[5,65,.75],[6,69,1.5],[7.5,65,.5],[8,64,1],[9,67,.75],[10,72,1.5],[11.5,71,.5],[12,69,.75],[13,67,.75],[14,64,.75],[15,60,1]];
+const canvas = document.getElementById('score');
+const ctx = canvas.getContext('2d');
+const button = document.getElementById('play');
+const error = document.getElementById('player-error');
+const Audio = window.AudioContext || window.webkitAudioContext;
+const secondsPerBeat = .48;
+let audio, voices = [], start = -1, frame = 0;
+function draw(beat = -1) {
+  const { width, height } = canvas.getBoundingClientRect();
+  const scale = window.devicePixelRatio || 1;
+  if (canvas.width !== Math.round(width * scale) || canvas.height !== Math.round(height * scale)) {
+    canvas.width = Math.round(width * scale);
+    canvas.height = Math.round(height * scale);
+  }
+  ctx.setTransform(scale, 0, 0, scale, 0, 0);
+  ctx.clearRect(0, 0, width, height);
+  const left = 27, top = 15, row = (height - 35) / 14, step = (width - left - 5) / 16;
+  ctx.font = '11px system-ui';
+  for (let i = 0; i < 14; i++) {
+    ctx.fillStyle = i % 2 ? '#193b34' : '#224741';
+    ctx.fillRect(left, top + i * row, step * 16, row - 1);
+  }
+  for (let i = 0; i <= 16; i++) {
+    ctx.fillStyle = i % 4 ? '#35594e' : '#668a78';
+    ctx.fillRect(left + i * step, top, 1, row * 14);
+    if (i < 16 && i % 4 === 0) {
+      ctx.fillStyle = '#b1cdbd';
+      ctx.fillText(String(i / 4 + 1), left + i * step + 4, height - 3);
+    }
+  }
+  ctx.fillStyle = '#b1cdbd';
+  ctx.fillText('C5', 1, top + 2 * row - 2);
+  ctx.fillText('C4', 1, top + 14 * row - 2);
+  for (const [at, pitch, duration] of notes) {
+    ctx.fillStyle = beat >= at && beat < at + duration ? '#f3ce62' : '#a8d2a2';
+    ctx.fillRect(left + at * step + 2, top + (73 - pitch) * row + 1, Math.max(2, duration * step - 4), row - 3);
+  }
+  if (beat >= 0 && beat < 16) {
+    ctx.fillStyle = '#f3ce62';
+    ctx.fillRect(left + beat * step, top, 1.5, row * 14);
+  }
+}
+function stop() {
+  cancelAnimationFrame(frame);
+  voices.forEach(voice => { try { voice.stop(); } catch {} });
+  voices = [];
+  start = -1;
+  button.textContent = '试听旋律';
+  button.setAttribute('aria-pressed', 'false');
+  draw();
+}
+function animate() {
+  const beat = (audio.currentTime - start) / secondsPerBeat;
+  if (beat >= 16) { stop(); return; }
+  draw(beat);
+  frame = requestAnimationFrame(animate);
+}
+if (ctx) {
+  draw();
+  new ResizeObserver(() => draw(start < 0 ? -1 : (audio.currentTime - start) / secondsPerBeat)).observe(canvas);
+  if (Audio) {
+    button.hidden = false;
+    button.setAttribute('aria-pressed', 'false');
+    button.addEventListener('click', async () => {
+      if (start >= 0) { stop(); return; }
+      button.disabled = true;
+      error.hidden = true;
+      try {
+        audio ||= new Audio();
+        await audio.resume();
+        start = audio.currentTime + .05;
+        for (const [at, pitch, duration] of notes) {
+          const oscillator = audio.createOscillator();
+          const gain = audio.createGain();
+          const time = start + at * secondsPerBeat;
+          const end = time + duration * secondsPerBeat;
+          oscillator.type = 'triangle';
+          oscillator.frequency.value = 440 * 2 ** ((pitch - 69) / 12);
+          gain.gain.setValueAtTime(.0001, time);
+          gain.gain.exponentialRampToValueAtTime(.12, time + .025);
+          gain.gain.exponentialRampToValueAtTime(.0001, end);
+          oscillator.connect(gain).connect(audio.destination);
+          oscillator.start(time);
+          oscillator.stop(end + .01);
+          voices.push(oscillator);
+        }
+        button.textContent = '停止试听';
+        button.setAttribute('aria-pressed', 'true');
+        animate();
+      } catch {
+        stop();
+        error.textContent = '当前浏览器无法播放示例旋律。';
+        error.hidden = false;
+      } finally {
+        button.disabled = false;
+      }
+    });
+  }
+}
+</script>
+</body>
+</html>
